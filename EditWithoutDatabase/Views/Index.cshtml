@@ -1,0 +1,12 @@
+@model List<Product>
+
+<table>
+    @foreach(var p in Model)
+    {
+        <tr>
+            <td>@p.Id</td>
+            <td>@p.Name</td>
+            <td><a asp-action="Edit" asp-route-id="@p.Id">Edit</a></td>
+        </tr>
+    }
+</table>

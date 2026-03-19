@@ -1,0 +1,9 @@
+@model Draft
+
+<form asp-action="Editor" method="post">
+    <input asp-for="Title" placeholder="Title" />
+    <textarea asp-for="Content" placeholder="Write here..."></textarea>
+    
+    <button type="submit" name="action" value="preview">Preview</button>
+    <button type="submit" name="action" value="save">Save</button>
+</form>

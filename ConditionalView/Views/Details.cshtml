@@ -1,0 +1,23 @@
+@model Order
+
+<h2>Order Details</h2>
+
+<ul>
+    <li><strong>Order ID:</strong> @Model.OrderId</li>
+    <li><strong>Customer:</strong> @Model.CustomerName</li>
+    <li><strong>Total Amount:</strong> @Model.Amount</li>
+</ul>
+
+@if (Model.IsPremiumCustomer)
+{
+    <div style="color: green; font-weight: bold;">
+        <p>Premium Discount Applied 🎉</p>
+    </div>
+}
+
+@if (Model.Amount > 5000)
+{
+    <div style="color: blue; font-weight: bold;">
+        <p>Eligible for Free Shipping</p>
+    </div>
+}

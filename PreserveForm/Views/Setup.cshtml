@@ -1,0 +1,28 @@
+@model Profile
+
+<form asp-action="Setup" method="post">
+    <div>
+        <label>Name:</label>
+        <input asp-for="Name" />
+        <span asp-validation-for="Name" style="color:red;"></span>
+    </div>
+
+    <div>
+        <label>Gender:</label>
+        <select asp-for="Gender">
+            <option value="">Select...</option>
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+            <option value="Other">Other</option>
+        </select>
+        <span asp-validation-for="Gender" style="color:red;"></span>
+    </div>
+
+    <div>
+        <label>Skills:</label>
+        <input asp-for="KnowsCSharp" type="checkbox" /> C#
+        <input asp-for="KnowsSql" type="checkbox" /> SQL
+    </div>
+
+    <button type="submit">Submit</button>
+</form>

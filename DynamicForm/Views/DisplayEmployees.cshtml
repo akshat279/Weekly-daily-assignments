@@ -1,0 +1,9 @@
+@model List<Employee>
+
+<h2>Submitted Employees</h2>
+<ul>
+    @foreach (var emp in Model)
+    {
+        <li>@emp.Name - @emp.Age years old</li>
+    }
+</ul>

@@ -1,0 +1,15 @@
+@model User
+
+<form asp-action="Register" method="post">
+    <div>
+        <label asp-for="Username"></label>
+        <input asp-for="Username" />
+        <span asp-validation-for="Username" style="color:red;"></span>
+    </div>
+    <div>
+        <label asp-for="Password"></label>
+        <input asp-for="Password" type="password" />
+        <span asp-validation-for="Password" style="color:red;"></span>
+    </div>
+    <button type="submit">Register</button>
+</form>
